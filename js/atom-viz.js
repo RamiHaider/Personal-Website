@@ -28,8 +28,11 @@
 
     /* ── Resize ── */
     function resize() {
-        W  = canvas.width  = canvas.offsetWidth;
-        H  = canvas.height = canvas.offsetHeight || 400;
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        W  = canvas.offsetWidth;
+        H  = canvas.offsetHeight || 400;
+        canvas.width = W * dpr; canvas.height = H * dpr;   // sharp on phones and good screens
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         CX = W / 2;
         CY = H / 2;
     }
@@ -217,7 +220,7 @@
     }, { passive: true });
 
     canvas.addEventListener('touchmove', function (e) {
-        e.preventDefault();
+        /* no preventDefault: a swipe up or down scrolls the page (touch-action: pan-y), sideways turns the net */
         if (e.touches.length === 1 && dragging) {
             rotY   += (e.touches[0].clientX - lastMX) * 0.006;
             rotX   += (e.touches[0].clientY - lastMY) * 0.006;
@@ -227,6 +230,7 @@
     }, { passive: false });
 
     canvas.addEventListener('touchend', function () { dragging = false; });
+    canvas.addEventListener('touchcancel', function () { dragging = false; });
 
     /* ── Init ── */
     canvas.style.cursor = 'grab';

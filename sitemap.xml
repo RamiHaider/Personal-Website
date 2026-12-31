@@ -1,52 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Sitemap for Rami Haider Abou-Shamalah (Abushamalah)'s personal website. Please note that both spellings of the last name are used: Abou-Shamalah (Canada) and Abushamalah (United States). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ramihaider.me/</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/MLEngineer/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/Geoscience/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/DataScientist/</loc>
+    <lastmod>2026-03-06</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/Educator/</loc>
+    <lastmod>2026-03-06</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/about/</loc>
+    <lastmod>2026-03-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/contact/</loc>
+    <lastmod>2025-01-27</lastmod>
   </url>
   <url>
     <loc>https://ramihaider.me/blog/</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-03-08</lastmod>
   </url>
   <url>
-    <loc>https://ramihaider.me/blog/quebecai.html</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ramihaider.me/blog/logistic-regression.html</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://ramihaider.me/blog/geojson-vs-shapefile-vs-geopackage.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://ramihaider.me/blog/hashing-vs-nested-loops.html</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-01-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/blog/interactive-lr.html</loc>
+    <lastmod>2026-01-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/blog/loss-vs-data-space.html</loc>
+    <lastmod>2026-01-13</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/blog/open-set-detection.html</loc>
+    <lastmod>2026-03-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/blog/quebecai.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ramihaider.me/blog/visualize-cnn.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://ramihaider.me/portfolio/quebec-minerals.html</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2025-06-01</lastmod>
   </url>
   <url>
     <loc>https://ramihaider.me/portfolio/automation-tasks.html</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2025-08-01</lastmod>
   </url>
-  <url>
-    <loc>https://ramihaider.me/dashboard/</loc>
-    <lastmod>2024-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-</urlset> 
+</urlset>

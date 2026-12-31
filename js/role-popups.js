@@ -18,20 +18,37 @@ document.addEventListener('DOMContentLoaded', function () {
         geo: {
             title: 'Geoscientist',
             theme: 'theme-geo',
-            bio: 'I am a P.Geo accredited geoscientist registered with the Professional Geoscientists of Ontario. My work spans induced polarization (IP) surveys, airborne geophysics, and mineral exploration targeting. I apply data science and machine learning to geoscientific problems\u2014geospatial analysis, deposit modeling, and integrating geological and geophysical datasets to identify high-potential exploration targets.',
+            bio: 'I am a professional geoscientist (P.Geo.), registered with Professional Geoscientists Ontario, and Database-GIS Manager at Maple Gold Mines. My work spans induced polarization (IP) surveys, airborne geophysics, and mineral exploration targeting. I apply data science and machine learning to geoscientific problems\u2014geospatial analysis, deposit modeling, and integrating geological and geophysical datasets to identify high-potential exploration targets.',
             highlights: [],
             timeline: {
                 career: [
                     {
-                        year: 'July 2025 – Present',
-                        title: 'Project Geologist — Seequent',
-                        description: 'Technical subject-matter expert supporting geoscience users worldwide. Troubleshooting databases, APIs, and data pipelines. Assisting customers with data integrity, onboarding, and system integration.'
+                        year: 'Oct 2026 – Present',
+                        title: 'Database-GIS Manager — Maple Gold Mines',
+                        description: 'Looking after the drill-hole database, the GIS and the assay QA/QC of a gold explorer in Quebec\'s Abitibi greenstone belt.',
+                        link: { label: 'maplegoldmines.com', url: 'https://www.maplegoldmines.com/' }
                     },
                     {
-                        year: 'June 2025',
-                        title: 'Began GeomindAI.com',
-                        description: 'Mineral prospectivity platform. Ensembled CNN-GBT model processing magnetic imagery and geological features, trained on 450K+ geospatial samples. Dockerized inference pipeline with PostGIS backend.',
-                        link: { label: 'GeomindAI.com', url: 'https://geomindai.com' }
+                        year: 'Mar 2026 – Oct 2026',
+                        title: 'Senior AI Engineer — Stablein Solutions',
+                        description: 'Computer vision and full-stack AI products. The details are on the AI Engineer page.',
+                        link: { label: 'AI Engineer page', url: '/MLEngineer/' }
+                    },
+                    {
+                        year: 'July 2025 – Mar 2026',
+                        title: 'Data Solutions Support Specialist — Seequent, a Bentley company',
+                        description: 'Supported exploration teams using MX Deposit and Imago: imports, calculated fields, export scripts and API questions.'
+                    },
+                    {
+                        year: 'April 2025',
+                        title: 'P.Geo. Designation',
+                        description: 'Registered Professional Geoscientist with Professional Geoscientists Ontario.'
+                    },
+                    {
+                        year: 'Jan 2025',
+                        title: 'Founded GeoMind AI',
+                        description: 'My own practice for geoscience data and AI. Free tools for drill holes, borehole logs and grids, and a gold and base metal prospectivity model for Quebec.',
+                        link: { label: 'geomindai.com', url: 'https://geomindai.com' }
                     },
                     {
                         year: '2025',
@@ -40,24 +57,25 @@ document.addEventListener('DOMContentLoaded', function () {
                         link: { label: 'Hadoona.com', url: 'https://hadoona.com' }
                     },
                     {
-                        year: 'April 2025',
-                        title: 'P.Geo Designation',
-                        description: 'Registered Professional Geoscientist with the Professional Geoscientists of Ontario.'
+                        year: 'Sept 2024',
+                        title: 'Speaker at KEGS',
+                        description: 'Talk "Using Machine Learning Algorithms to detect noise features in ground magnetic data".',
+                        link: { label: 'View Slides (PDF)', url: 'assets/images/TimeSeriesPresentation.pdf' }
+                    },
+                    {
+                        year: 'June 2024',
+                        title: 'GIT Designation',
+                        description: 'Geoscientist-in-Training with Professional Geoscientists Ontario.'
                     },
                     {
                         year: 'June 2023 – July 2025',
                         title: 'Geophysicist — Sander Geophysics',
-                        description: 'Processed and interpreted airborne geophysical data (magnetics, EM, gravity, radiometrics). Designed and led field surveys. Built Python ETL pipelines and automated anomaly detection with ML.'
-                    },
-                    {
-                        year: 'Dec 2022',
-                        title: 'GIT Designation',
-                        description: 'Geologist-in-Training designation from the Professional Geoscientists of Ontario.'
+                        description: 'Processed and checked airborne geophysical data (magnetics, electromagnetics, gravity, radiometrics), in the office and in the field. Built a machine learning tool that finds noise in ground magnetic data.'
                     },
                     {
                         year: 'Dec 2021 – June 2023',
-                        title: 'Environmental Field Consultant — Stantec / Geospatial Geoscientist — Innovative Mining',
-                        description: 'Led a team of 5 geoscientists in data extraction and feature engineering for ML pipelines. Led a team in sourcing data for CNN-based Mineral Prospectivity and model development. ArcGIS and QGIS geospatial analysis. Managed project budgets and stakeholder coordination.'
+                        title: 'Data Analyst, then Lead — Innovative Mining',
+                        description: 'Led the geoscience data team of a mineral-targeting start-up. Sourced and prepared the data for a CNN-based prospectivity model, with ArcGIS and QGIS.'
                     },
                     {
                         year: '2021–2022',
@@ -72,8 +90,8 @@ document.addEventListener('DOMContentLoaded', function () {
                     },
                     {
                         year: '2016–2020',
-                        title: 'BSc Geoscience & Applied Mathematics — Western University',
-                        description: 'Bachelor of Science in Geology and Applied Mathematics.'
+                        title: 'BSc in Geology, minor in Applied Mathematics — Western University',
+                        description: 'Where the maths and the rocks started.'
                     }
                 ]
             }
@@ -85,9 +103,9 @@ document.addEventListener('DOMContentLoaded', function () {
             highlights: []
         },
         ml: {
-            title: 'ML Engineer',
+            title: 'AI Engineer',
             theme: 'theme-ml',
-            bio: 'I build and deploy machine learning models including deep learning, CNNs, and time series systems. Focused on practical solutions from prototype to production.',
+            bio: 'I build AI products from the first experiment to production: computer vision, language models, and the web apps, APIs and databases around them. Most recently as Senior AI Engineer at Stablein Solutions. Now I manage the drill-hole database and GIS at Maple Gold Mines.',
             highlights: [],
             socialLinks: [
                 { icon: 'https://cdn.worldvectorlogo.com/logos/linkedin-icon-2.svg', alt: 'LinkedIn', url: 'https://www.linkedin.com/in/ramihaider/' },
@@ -97,53 +115,65 @@ document.addEventListener('DOMContentLoaded', function () {
             timeline: {
                 career: [
                     {
+                        year: 'Oct 2026 – Present',
+                        title: 'Database-GIS Manager — Maple Gold Mines',
+                        description: 'Drill-hole database, GIS and assay QA/QC for a gold explorer in Quebec. The details are on the Geoscientist page.',
+                        link: { label: 'Geoscientist page', url: '/Geoscience/' }
+                    },
+                    {
+                        year: 'Mar 2026 – Oct 2026',
+                        title: 'Senior AI Engineer — Stablein Solutions',
+                        description: 'Computer vision and full-stack AI for the promotional products industry. Systems that find, place and check artwork in images, and everything around them: web apps, APIs, databases, cloud deployment, tests and monitoring. Started as Senior Vision and Image Processing Developer, Senior AI Engineer from June.',
+                        link: { label: 'stableinsolutions.com', url: 'https://stableinsolutions.com/' }
+                    },
+                    {
                         year: 'Feb 2026',
                         title: 'Began ML Teaching Series',
                         description: 'Started creating content teaching deep intuitive math and visualizations of machine learning concepts.',
                         link: { label: 'Watch on YouTube', url: 'https://www.youtube.com/watch?v=I28UmlvljiM' }
                     },
                     {
-                        year: 'June 2025',
-                        title: 'Began GeomindAI.com',
-                        description: 'Mineral prospectivity mapper powered by an ensembled CNN trained on geophysical and geochemical data to predict mineral deposit locations.',
-                        link: { label: 'GeomindAI.com', url: 'https://geomindai.com' }
-                    },
-                    {
                         year: 'March 2025',
                         title: 'Began Hadoona.com',
-                        description: 'Fullstack web application with a Flutter mobile app for offline capturing of field data. Node.js backend with a Flutter frontend for seamless offline-first geospatial data collection.',
+                        description: 'Full-stack web application with a Flutter mobile app for capturing field data offline, on a Node.js backend.',
                         link: { label: 'Hadoona.com', url: 'https://hadoona.com' }
+                    },
+                    {
+                        year: 'Jan 2025',
+                        title: 'Founded GeoMind AI',
+                        description: 'A CNN and gradient-boosting model trained on Quebec\'s public geophysical and geochemical data, on a map you can click, plus free browser tools for geoscience files.',
+                        link: { label: 'geomindai.com', url: 'https://geomindai.com' }
                     },
                     {
                         year: 'Sept 2024',
                         title: 'Data Science Consultant — 1stoplaundry.com',
-                        description: 'Consulted for a high-growth laundry startup. Built statistical forecasting models and a dynamic pricing engine that drove an 80% increase in sales.'
+                        description: 'Forecasting models and pricing for a laundry pickup and delivery start-up.'
                     },
                     {
-                        year: 'Nov 2024',
-                        title: 'Speaker at KEGS Ottawa',
-                        description: 'Talk titled "Detecting Anomalies in Ground Magnetic Data using Supervised Learning".',
+                        year: 'Sept 2024',
+                        title: 'Speaker at KEGS',
+                        description: 'Talk "Using Machine Learning Algorithms to detect noise features in ground magnetic data".',
                         link: { label: 'View Slides (PDF)', url: 'assets/images/TimeSeriesPresentation.pdf' }
                     },
                     {
-                        year: 'June 2024',
-                        title: 'Masters in Data Science — University of Michigan',
-                        description: 'Began pursuing a Masters degree in Data Science.'
+                        year: 'June 2024 – Dec 2026',
+                        title: 'Master of Applied Data Science — University of Michigan',
+                        description: 'Finished the program in December 2026.'
                     },
                     {
-                        year: 'July 2021 – July 2025',
-                        title: 'ML Engineer — Sander Geophysics',
-                        description: 'Developed and fine-tuned a YOLO-based CNN for anomaly detection. Hosted model on AWS and built end-to-end ML pipelines.'
+                        year: 'June 2023 – July 2025',
+                        title: 'Geophysicist — Sander Geophysics',
+                        description: 'Built a machine learning tool that finds noise in ground magnetic data. It became part of the company\'s standard processing.'
                     },
                     {
-                        year: 'November 2020 – July 2021',
-                        title: 'Data Analyst / Engineer — Innovative Mining Solutions',
-                        description: 'Led a team in sourcing data for CNN-based Mineral Prospectivity and model development.'
+                        year: 'Dec 2021 – June 2023',
+                        title: 'Data Analyst, then Lead — Innovative Mining',
+                        description: 'Led the data team behind a CNN-based mineral prospectivity model.'
                     },
                     {
                         year: 'June 2020',
-                        title: 'BSc Applied Mathematics',
-                        description: 'Completed Bachelor of Science in Applied Mathematics.'
+                        title: 'BSc in Geology, minor in Applied Mathematics — Western University',
+                        description: 'Where the maths and the rocks started.'
                     }
                 ]
             },
@@ -155,9 +185,9 @@ document.addEventListener('DOMContentLoaded', function () {
                     link: 'blog/visualize-cnn.html'
                 },
                 {
-                    title: 'GeomindAI — Mineral Targeting Platform',
-                    description: 'Full implementation of the mineral targeting platform with ensembled CNN architecture and interactive mapping.',
-                    tags: ['Platform', 'CNN', 'AWS'],
+                    title: 'GeoMind AI — Mineral Targeting Platform',
+                    description: 'How the Quebec mineral targeting model was built: the data, the CNN, the XGBoost step and the map.',
+                    tags: ['Platform', 'CNN', 'XGBoost'],
                     link: 'blog/quebecai.html'
                 }
             ]
